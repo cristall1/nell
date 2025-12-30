@@ -1,0 +1,26 @@
+﻿# Build files
+.gradle/
+build/
+app/build/
+*/build/
+
+# IDE
+.idea/
+*.iml
+local.properties
+
+# Keys and secrets
+*.jks
+*.keystore
+
+# Logs and temp
+*.log
+*.hprof
+*.txt
+
+# Archives
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db

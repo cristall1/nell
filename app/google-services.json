@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "621757244896",
+    "project_id": "nellchat",
+    "storage_bucket": "nellchat.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:621757244896:android:46200fefdffc5a5093f785",
+        "android_client_info": {
+          "package_name": "com.nell.chat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCORQ4wa1lDlmpFjho_DMDRmN16dVOjrjM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

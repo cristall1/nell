@@ -1,0 +1,9 @@
+{
+    "versionCode": 24,
+    "versionName": "1.4.0",
+    "minVersionCode": 1,
+    "releaseNotes": "Вход по ключам, свой WebRTC signaling",
+    "downloadUrl": "/api/app/download",
+    "updatedAt": "2025-12-26T20:00:00.000Z",
+    "apkSize": 45073039
+}

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Telegram-inspired colors -->
+    
+    <!-- Primary Blue -->
+    <color name="telegram_blue">#2AABEE</color>
+    <color name="telegram_blue_dark">#229ED9</color>
+    <color name="telegram_blue_light">#64B5F6</color>
+    
+    <!-- Backgrounds - Light -->
+    <color name="background_light">#FFFFFF</color>
+    <color name="surface_light">#F7F7F7</color>
+    <color name="surface_variant_light">#ECEFF1</color>
+    
+    <!-- Backgrounds - Dark -->
+    <color name="background_dark">#17212B</color>
+    <color name="surface_dark">#1E2C3A</color>
+    <color name="surface_variant_dark">#242F3D</color>
+    
+    <!-- Text - Light -->
+    <color name="text_primary_light">#000000</color>
+    <color name="text_secondary_light">#8E8E93</color>
+    
+    <!-- Text - Dark -->
+    <color name="text_primary_dark">#FFFFFF</color>
+    <color name="text_secondary_dark">#8E99A4</color>
+    
+    <!-- Message bubbles -->
+    <color name="bubble_outgoing">#EEFFDE</color>
+    <color name="bubble_outgoing_dark">#2B5278</color>
+    <color name="bubble_incoming">#FFFFFF</color>
+    <color name="bubble_incoming_dark">#182533</color>
+    
+    <!-- Status colors -->
+    <color name="online_green">#4CAF50</color>
+    <color name="check_read">#4FC3F7</color>
+    <color name="check_unread">#8E8E93</color>
+    
+    <!-- Call buttons -->
+    <color name="call_accept">#4CAF50</color>
+    <color name="call_decline">#F44336</color>
+</resources>

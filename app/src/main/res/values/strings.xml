@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NellChat</string>
+    
+    <!-- Auth -->
+    <string name="login">Вход</string>
+    <string name="register">Регистрация</string>
+    <string name="username">Имя пользователя</string>
+    <string name="password">Пароль</string>
+    <string name="confirm_password">Подтвердите пароль</string>
+    <string name="dont_have_account">Нет аккаунта? Зарегистрируйтесь</string>
+    <string name="already_have_account">Уже есть аккаунт? Войдите</string>
+    <string name="username_taken">Это имя пользователя занято</string>
+    <string name="username_available">Имя пользователя доступно</string>
+    
+    <!-- Chat -->
+    <string name="chats">Чаты</string>
+    <string name="type_message">Напишите сообщение…</string>
+    <string name="send">Отправить</string>
+    <string name="no_chats">Нет чатов</string>
+    <string name="start_chatting">Начните общение!</string>
+    
+    <!-- Calls -->
+    <string name="incoming_call">Входящий звонок</string>
+    <string name="outgoing_call">Исходящий звонок</string>
+    <string name="accept">Принять</string>
+    <string name="decline">Отклонить</string>
+    <string name="end_call">Завершить</string>
+    <string name="mute">Выключить микрофон</string>
+    <string name="unmute">Включить микрофон</string>
+    <string name="camera_off">Выключить камеру</string>
+    <string name="camera_on">Включить камеру</string>
+    <string name="switch_camera">Переключить камеру</string>
+    
+    <!-- Profile -->
+    <string name="profile">Профиль</string>
+    <string name="edit_profile">Редактировать профиль</string>
+    <string name="display_name">Имя</string>
+    <string name="bio">О себе</string>
+    <string name="save">Сохранить</string>
+    <string name="logout">Выйти</string>
+    <string name="search_users">Поиск пользователей</string>
+    <string name="search_by_username">Найти по имени пользователя</string>
+    <string name="user_not_found">Пользователь не найден</string>
+    
+    <!-- General -->
+    <string name="loading">Загрузка…</string>
+    <string name="error">Ошибка</string>
+    <string name="retry">Повторить</string>
+    <string name="cancel">Отмена</string>
+    <string name="ok">OK</string>
+</resources>
